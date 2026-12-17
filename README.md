@@ -18,8 +18,8 @@ and business decisions.
 dunnhumby - The Complete Journey
 
 ## Development Roadmap
-- [ ] Data ingestion and cleaning
-- [ ] SQL analytics and database modeling
+- [x] Data ingestion and validation
+- [x] SQL analytics and database modeling
 - [ ] Customer segmentation
 - [ ] Promotion effectiveness analysis
 - [ ] Demand forecasting
@@ -27,7 +27,11 @@ dunnhumby - The Complete Journey
 - [ ] Interactive analytics dashboard
 
 ## Status
-Phase 1: Data exploration and validation
+Phase 2 — PostgreSQL and retail KPIs
+
+See the [database guide](docs/database.md) for the schema diagram, design choices,
+setup commands and integration tests. The loader refreshes the local retail
+tables from all eight CSVs. Run it only when you want to replace their contents.
 
 ## Reproduce Phase 1
 
